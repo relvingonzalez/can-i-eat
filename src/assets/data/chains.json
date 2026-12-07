@@ -799,12 +799,12 @@
         },
         {
           "category": "Salads",
-          "name": "Cobb Salad w/ Grilled Filet (Warm)",
+          "name": "Cobb Salad w/ Grilled Filet",
           "contains": [
             "milk",
             "egg"
           ],
-          "id": "salads-cobb-salad-w-grilled-filet-warm"
+          "id": "salads-cobb-salad-w-grilled-filet"
         },
         {
           "category": "Salads",
@@ -865,12 +865,12 @@
         },
         {
           "category": "Salads",
-          "name": "Spicy Southwest Salad w/ Grilled Filet (Warm)",
+          "name": "Spicy Southwest Salad w/ Grilled Filet",
           "contains": [
             "milk",
             "egg"
           ],
-          "id": "salads-spicy-southwest-salad-w-grilled-filet-warm"
+          "id": "salads-spicy-southwest-salad-w-grilled-filet"
         },
         {
           "category": "Salads",
@@ -933,12 +933,12 @@
         },
         {
           "category": "Salads",
-          "name": "Market Salad w/ Grilled Filet (Warm)",
+          "name": "Market Salad w/ Grilled Filet",
           "contains": [
             "milk",
             "treenuts"
           ],
-          "id": "salads-market-salad-w-grilled-filet-warm"
+          "id": "salads-market-salad-w-grilled-filet"
         },
         {
           "category": "Salads",
@@ -1911,9 +1911,9 @@
         },
         {
           "category": "Coffee",
-          "name": "Hot Coffee",
+          "name": "Hot Coffees",
           "contains": [],
-          "id": "coffee-hot-coffee"
+          "id": "coffee-hot-coffees"
         },
         {
           "category": "Coffee",
@@ -2963,7 +2963,7 @@
         }
       ],
       "source": "official",
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "chain-first-watch",
@@ -3647,7 +3647,9 @@
           "category": "Soups",
           "name": "Clam Chowder - Bowl",
           "contains": [
+            "fish",
             "milk",
+            "shellfish",
             "wheat",
             "celery",
             "gluten"
@@ -3658,7 +3660,9 @@
           "category": "Soups",
           "name": "Clam Chowder - Cup",
           "contains": [
+            "fish",
             "milk",
+            "shellfish",
             "wheat",
             "celery",
             "gluten"
@@ -4438,7 +4442,7 @@
         }
       ],
       "source": "official",
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "chain-freddys",
@@ -5656,7 +5660,7 @@
         }
       ],
       "source": "official",
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "chain-in-n-out",
@@ -7448,7 +7452,7 @@
         }
       ],
       "source": "official",
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "chain-pollo-tropical",
@@ -8691,7 +8695,7 @@
         }
       ],
       "source": "official",
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "chain-sweetgreen",
