@@ -2103,6 +2103,7 @@
           "category": "Buns",
           "name": "White Bun (Unbuttered)",
           "contains": [
+            "soy",
             "wheat",
             "sesame"
           ],
@@ -2963,7 +2964,7 @@
         }
       ],
       "source": "official",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "chain-first-watch",
@@ -4442,7 +4443,7 @@
         }
       ],
       "source": "official",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "chain-freddys",
@@ -5660,7 +5661,7 @@
         }
       ],
       "source": "official",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "chain-in-n-out",
@@ -7452,7 +7453,7 @@
         }
       ],
       "source": "official",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "chain-pollo-tropical",
@@ -8695,7 +8696,7 @@
         }
       ],
       "source": "official",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "chain-sweetgreen",
